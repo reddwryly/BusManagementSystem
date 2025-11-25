@@ -1,0 +1,15 @@
+Pitch:
+I am planning to work independently on the mini project, and my idea is a bus management system. 
+This would track multiple buses, and things like their routes(stops, arrival times, delays), 
+drivers, and passengers. Some examples of functions would include calculating the sum of gathered 
+fares and total passengers, "needs cleaned," which would be set to true after every certain number 
+of passengers and then reset, and similarly "needs maintenance" after a certain number of miles. 
+
+Requirements:
+*Struct
+*Array
+*Linked List
+*Stack
+*Queue 
+*Sorting 
+*Binary Search 

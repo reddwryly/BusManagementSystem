@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "xstring": "cpp",
+        "iostream": "cpp",
+        "iosfwd": "cpp",
+        "ostream": "cpp",
+        "xiosbase": "cpp",
+        "xutility": "cpp",
+        "string": "cpp"
+    }
+}
